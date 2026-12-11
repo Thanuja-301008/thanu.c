@@ -1,2 +1,1 @@
-# thanu.c
-C Basics
+#include<stdio.h>
