@@ -1,0 +1,2 @@
+# thanu.c
+C Basics
